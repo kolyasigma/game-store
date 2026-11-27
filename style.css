@@ -1,0 +1,98 @@
+
+body {
+    background: #151515;
+    color: white;
+    font-family: Arial;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+.menu {
+    background: #252525;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 15px;
+}
+
+.main {
+    background: #292929;
+    text-align: center;
+    padding: 40px;
+    margin-top: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+}
+
+.game {
+    background: #292929;
+    margin: 10px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+}
+
+.service {
+    background: #292929;
+    margin: 10px;
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+footer {
+    background: #252525;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+button {
+    animation: knopka 2s infinite;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0066ff;
+    transform: scale(1.1);
+}
+
+@keyframes knopka {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
